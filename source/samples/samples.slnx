@@ -1,0 +1,34 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="00-hello_world/00-hello_world.vcxproj" Id="86c8ea8d-f3c6-4111-8b5f-f7ab2c99bd24" />
+  <Project Path="01-arithmetic/01-arithmetic.vcxproj" Id="30aa2503-1dc6-4f29-9a0a-09364a41b477" />
+  <Project Path="02-constants/02-constants.vcxproj" Id="9a0ac486-a998-403b-a14a-fb6f687cee58" />
+  <Project Path="03-strings/03-strings.vcxproj" Id="16131fbf-275e-48e3-9f69-1af422cca851" />
+  <Project Path="04-if_else/04-if_else.vcxproj" Id="e637dff4-ae62-44a0-b08f-cf1c0049982b" />
+  <Project Path="05-loops/05-loops.vcxproj" Id="dad50483-efd5-43a0-a178-706b79a7cac3" />
+  <Project Path="06-switch/06-switch.vcxproj" Id="68b98785-76cf-4a88-9235-1d0fe2dcea1e" />
+  <Project Path="07-recursion/07-recursion.vcxproj" Id="2984e974-3362-4351-8156-fd347bc8feb4" />
+  <Project Path="08-crackme/08-crackme.vcxproj" Id="5f1d9850-1e29-4ef3-836f-b37b511a0309" />
+  <Project Path="09-function_pointers/09-function_pointers.vcxproj" Id="132b8a52-4054-450b-8783-5d79e5e8d110" />
+  <Project Path="10-structs/10-structs.vcxproj" Id="ca437783-ac15-46ab-90ef-a4bd72377884" />
+  <Project Path="11-float_simd/11-float_simd.vcxproj" Id="0a6d1f16-ecc3-46f9-8f47-00ac6014c5d1" />
+  <Project Path="12-big_function/12-big_function.vcxproj" Id="94fd15ed-37eb-457c-ab5e-ea51acba9f2a" />
+  <Project Path="13-tls/13-tls.vcxproj" Id="22b2f90d-e963-4639-bf0a-13484ce04bef" />
+  <Project Path="14-imports/14-imports.vcxproj" Id="ca4c0eac-96a6-45cb-aa4d-34f075236738" />
+  <Project Path="15-seh/15-seh.vcxproj" Id="ccbb9b48-67bf-4e91-a8aa-a3160463f8e9" />
+  <Project Path="16-cpp_classes/16-cpp_classes.vcxproj" Id="e6bcd978-edca-42ae-9faf-b9bc0800b319" />
+  <Project Path="17-cpp_stl/17-cpp_stl.vcxproj" Id="51df4064-d2d5-4b8d-8e67-4a1d9dc6a740" />
+  <Project Path="18-threads/18-threads.vcxproj" Id="74b1f681-5ebd-43c7-b462-a560b17feccd" />
+  <Project Path="19-hashes/19-hashes.vcxproj" Id="1f3c7a52-8d4e-4b9a-a6c1-2e5f9b7d0c31" />
+  <Project Path="20-cipher/20-cipher.vcxproj" Id="c23e5c5e-98f1-4181-bf0a-00f97c1c275e" />
+  <Project Path="21-compression/21-compression.vcxproj" Id="71b8098d-989e-40b6-a177-1e28b0826855" />
+  <Project Path="22-interpreter/22-interpreter.vcxproj" Id="e518a68a-b759-40f2-9432-de5f0c2ecb6c" />
+  <Project Path="23-json/23-json.vcxproj" Id="f90a6f7f-2a81-4d79-b74d-bcb2fb1c14ef" />
+  <Project Path="24-snake/24-snake.vcxproj" Id="090a1ebb-a83a-4071-be58-a6eae67d877d" />
+  <Project Path="25-http_client/25-http_client.vcxproj" Id="7e6a74ab-55d8-4d4b-afd5-0557675dfb4f" />
+  <Project Path="26-sqlite3/26-sqlite3.vcxproj" Id="397a8360-4a89-4f40-a666-8a400229428d" />
+  <Project Path="shared_lib/shared_lib.vcxproj" Id="59eda611-c293-426a-b939-2d99931428ca" />
+</Solution>

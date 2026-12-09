@@ -1,0 +1,13 @@
+<Project>
+  <!-- Keep vectorized code to SSE2: no automatic AVX2 or AVX-512 code paths and no AVX2 STL algorithms.
+       Some binary tools cannot process these instructions. -->
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalOptions>/d2Qvec-sse2only %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>_USE_STD_VECTOR_ALGORITHMS=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalOptions>/d2:-Qvec-sse2only %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+</Project>
